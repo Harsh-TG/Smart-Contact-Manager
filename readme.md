@@ -1,10 +1,10 @@
-## Smart Contact Manager
+# Smart Contact Manager
 
 A full-stack contact management system built with Spring Boot that allows users to manage their personal and professional contacts with advanced features like authentication, cloud storage, and email services.
 
-🚀 Features
+## Features
 
-🔑 User Authentication
+### User Authentication
 
 Signup with email & password
 
@@ -12,7 +12,7 @@ Email verification link
 
 Social login (Google, GitHub)
 
-👥 Contact Management
+### Contact Management
 
 Add contacts with profile pictures
 
@@ -28,23 +28,23 @@ Mark favorite contacts
 
 Pagination support
 
-📧 Email Features
+### Email Features
 
 Compose and send emails directly from SCM
 
 Email with text + attachments
 
-📂 Data Export
+### Data Export
 
 Export contact data to Excel
 
-⚙️ User Settings
+### User Settings
 
 View & edit profile details
 
 Dark and light themes
 
-🛠️ Technologies Used
+## Technologies Used
 Backend
 
 Spring Boot (Latest Version)
@@ -65,7 +65,7 @@ Validation
 
 Java Email Services
 
-Database
+### Database
 
 MySQL / PostgreSQL
 
@@ -73,7 +73,7 @@ Cloud & File Storage
 
 AWS / Cloudinary SDK
 
-Frontend
+### Frontend
 
 JavaScript
 
@@ -81,18 +81,18 @@ TailwindCSS
 
 Flowbite Components
 
-Reporting Tools
+### Reporting Tools
 
 PDF/Excel tools for generating reports
 
-📦 Project Structure
+## Project Structure
 Smart-Contact-Manager/
 │── src/main/java/com/scm/      # Backend source code
 │── src/main/resources/         # Configurations, templates, static files
 │── pom.xml                     # Maven dependencies
 │── README.md                   # Project documentation
 
-✨ Future Enhancements
+## Future Enhancements
 
 Add WhatsApp/SMS integration
 
@@ -102,7 +102,7 @@ Role-based access (Admin/User)
 
 Mobile app integration
 
-🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please fork the repository and create a pull request.
 
